@@ -13,13 +13,12 @@ This repository is the companion giveaway for the **Personal AI 101** playbook: 
 
 ## Quick start (10 minutes)
 
-1. Install Google Antigravity CLI (`agy`) from https://antigravity.google.
-2. Clone this repository and open it:
+1. Install **Google Antigravity App** (recommended, white icon) from https://antigravity.google/download. Power users can also use **Antigravity CLI (`agy`)**.
+2. Clone this repository and open the `personal-ai-starter` folder in Antigravity App (or run `agy` in the folder):
 
 ```bash
 git clone https://github.com/kapildoesmarketing/personal-ai-starter.git
 cd personal-ai-starter
-agy
 ```
 
 3. Run the onboarding prompt inside Antigravity:
@@ -84,7 +83,7 @@ personal-ai-starter/
 
 ## Laptop reality
 
-Local Antigravity runs on your machine. Start on-demand by typing `agy`. Keep your laptop awake if you enable scheduled runs with `/automation`. Move to a remote server only if you later need 24/7 execution.
+Local Antigravity runs on your machine. Start on-demand whenever you open Antigravity App or run `agy`. Keep your laptop awake if you enable scheduled runs with `/automation`. Move to a remote server only if you later need 24/7 execution.
 
 ## License
 
